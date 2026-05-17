@@ -1,0 +1,12 @@
+# Core Spark Framework
+pyspark==3.5.0
+
+# Delta Lake Support
+delta-spark==3.1.0
+
+# Kafka Integration
+kafka-python==2.0.2
+
+# Optional Utilities
+pandas==2.2.2
+numpy==1.26.4
